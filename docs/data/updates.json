@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "product": "Windows 11",
-  "generated_at": "2026-12-05T01:18:53+00:00",
-  "content_sha256": "196c44a1c8adaab8b40af64ac3d9029839c9a385b55a31c0c87829d9334659fc",
-  "latest_kb": "KB5132057",
+  "generated_at": "2026-12-09T01:35:55+00:00",
+  "content_sha256": "c010f5b7690616a2bb8c9398d6273bfc7e0d1c3b1b5270345b5aafe1b4484c40",
+  "latest_kb": "KB5135566",
   "latest_dev_build": "Build 26340.10147",
   "channels": {
     "stable": {
@@ -12,9 +12,27 @@
       "version": "26H2",
       "channel": "General Availability",
       "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/09/windows-11-version-26h2-update-history",
-      "count": 6,
-      "latest_id": "KB5132057",
+      "count": 7,
+      "latest_id": "KB5135566",
       "updates": [
+        {
+          "id": "KB5135566",
+          "date": "December 8, 2026",
+          "kb": "KB5135566",
+          "builds": [
+            "26300.10248",
+            "26200.10248",
+            "26100.10248"
+          ],
+          "update_type": "Security / Cumulative",
+          "channel": "General Availability",
+          "version": "26H2",
+          "title": "December 8, 2026—KB5135566 (OS Builds 26300.10248, 26200.10248 and 26100.10248)",
+          "support_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
+          "technical_url": "https://support.microsoft.com/en-us/help/5135566",
+          "msu_x64_url": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/bc04a60a-d5af-48ed-92e6-6b6192fa7869/public/windows11.0-kb5135566-x64_3252a3d27b5f97cc344b68f79473bc2e82cac65d.msu",
+          "msu_status": "available"
+        },
         {
           "id": "KB5132057",
           "date": "November 19, 2026",
@@ -343,5 +361,5 @@
       ]
     }
   },
-  "last_checked_at": "2026-12-05T01:18:53+00:00"
+  "last_checked_at": "2026-12-09T01:35:55+00:00"
 }
