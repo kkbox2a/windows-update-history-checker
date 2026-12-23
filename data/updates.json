@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "product": "Windows 11",
-  "generated_at": "2026-12-16T11:56:40+00:00",
-  "content_sha256": "6a5386b39674bcf9de3e29339a6dd66680bed3d2d8cadd858d70709840918ec7",
+  "generated_at": "2026-12-23T06:35:07+00:00",
+  "content_sha256": "684e65e536ccc0fc9b592bd01deb8f88e4f8c9fef9fbf8b13b049b9de2c36815",
   "latest_kb": "KB5143899",
-  "latest_dev_build": "Build 26340.10147",
+  "latest_dev_build": "Build 26340.10280",
   "channels": {
     "stable": {
       "id": "stable",
@@ -184,8 +184,24 @@
       "channel": "Experimental",
       "source_url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/",
       "count": 12,
-      "latest_id": "Build 26340.10147",
+      "latest_id": "Build 26340.10280",
       "updates": [
+        {
+          "id": "Build 26340.10280",
+          "date": "December 16, 2026",
+          "kb": "",
+          "builds": [
+            "26340.10280"
+          ],
+          "update_type": "Experimental",
+          "channel": "Experimental",
+          "version": "26H2",
+          "title": "Windows 11 Insider Experimental Preview Build 26340.10280",
+          "support_url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-10280",
+          "technical_url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-10280",
+          "msu_x64_url": "",
+          "msu_status": "not_applicable"
+        },
         {
           "id": "Build 26340.10147",
           "date": "December 4, 2026",
@@ -299,22 +315,6 @@
           "msu_status": "not_applicable"
         },
         {
-          "id": "Build 26340.9616",
-          "date": "October 7, 2026",
-          "kb": "",
-          "builds": [
-            "26340.9616"
-          ],
-          "update_type": "Experimental",
-          "channel": "Experimental",
-          "version": "26H2",
-          "title": "Windows 11 Insider Experimental Preview Build 26340.9616",
-          "support_url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-9616",
-          "technical_url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-9616",
-          "msu_x64_url": "",
-          "msu_status": "not_applicable"
-        },
-        {
           "id": "Build 26340.9233",
           "date": "August 21, 2026",
           "kb": "",
@@ -381,5 +381,5 @@
       ]
     }
   },
-  "last_checked_at": "2026-12-16T12:22:00+00:00"
+  "last_checked_at": "2026-12-23T06:35:07+00:00"
 }
